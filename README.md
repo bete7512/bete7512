@@ -53,7 +53,7 @@ var bete = Developer{
 
 ## Writing
 
-I write about Go internals and backend design at **[beteg.dev](https://beteg.dev)** — sync.Pool, goroutine leaks, error handling patterns.
+I write about Go internals and backend design at **[beteg.dev](https://www.beteg.dev)** — sync.Pool, goroutine leaks, error handling patterns.
 
 ## Elsewhere
 

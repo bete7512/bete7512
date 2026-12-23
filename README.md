@@ -6,9 +6,9 @@
 
 I build **distributed systems and high-performance backends in Go (Golang)**. I have 4+ years of backend experience and currently work at **[Nodeum](https://www.nodeum.io)**, on a petabyte-scale platform that moves data between parallel file systems (GPFS), NFS and S3 object storage.
 
-Based in Addis Ababa, Ethiopia (UTC+3). Top Rated Plus on Upwork, KCNA and AWS certified. **Open to remote backend and infrastructure roles.**
+Based in Addis Ababa, Ethiopia (UTC+3). KCNA and AWS certified. **Open to remote backend and infrastructure roles.**
 
-**[Website](https://www.beteg.dev)** · **[LinkedIn](https://linkedin.com/in/beteg)** · **[Upwork](https://www.upwork.com/freelancers/~01ba2188071ad03e0e)** · **[contact@beteg.dev](mailto:contact@beteg.dev)**
+**[Website](https://www.beteg.dev)** · **[LinkedIn](https://linkedin.com/in/beteg)** · **[contact@beteg.dev](mailto:contact@beteg.dev)**
 
 ## Open-source projects
 

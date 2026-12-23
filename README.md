@@ -29,7 +29,6 @@ I build **distributed systems and high-performance backends in Go (Golang)**. I 
 
 - **[Nodeum](https://www.nodeum.io)**, Backend Developer: data mobility across petabyte-scale hybrid storage, in Go
 - **Minab IT Solutions**, Backend Developer: Go, Hasura, PostgreSQL, AWS
-- **Rensys Engineering**, Full-Stack Developer: Node.js, Vue.js
 - **BSc in Information Technology**, Bahir Dar University
 
 ## Writing about Go

@@ -1,63 +1,42 @@
-# Bete Goshme
+<p align="center">
+  <a href="https://www.beteg.dev"><img src="assets/banner.svg" alt="Bete Goshme, Golang distributed systems engineer. Diagram of data moving from GPFS and NFS through Go workers to S3." width="100%"></a>
+</p>
 
-Backend developer, 4+ years. I work on distributed systems in Go — mostly moving large volumes of data between storage tiers without losing throughput or correctness along the way.
+# Bete Goshme, Golang Backend & Distributed Systems Engineer
 
-Currently at **[Nodeum](https://www.nodeum.io)**, building data mobility across petabyte-scale hybrid storage infrastructure.
+I build **distributed systems and high-performance backends in Go (Golang)**. I have 4+ years of backend experience and currently work at **[Nodeum](https://www.nodeum.io)**, on a petabyte-scale platform that moves data between parallel file systems (GPFS), NFS and S3 object storage.
 
-```go
-var bete = Developer{
-    Role:     "Backend Developer @ Nodeum",
-    Building: "Data mobility across distributed storage infrastructure",
-    Focus: []string{
-        "Go",
-        "Distributed Systems",
-        "Microservices",
-        "DevOps",
-    },
-}
-```
+Based in Addis Ababa, Ethiopia (UTC+3). Top Rated Plus on Upwork, KCNA and AWS certified. **Open to remote backend and infrastructure roles.**
 
-## What I work with
+**[Website](https://www.beteg.dev)** · **[LinkedIn](https://linkedin.com/in/beteg)** · **[Upwork](https://www.upwork.com/freelancers/~01ba2188071ad03e0e)** · **[contact@beteg.dev](mailto:contact@beteg.dev)**
 
-**Languages**
-![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white&style=flat-square)
-![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white&style=flat-square)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat-square)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+## Open-source projects
 
-**Data & messaging**
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square)
-![NATS](https://img.shields.io/badge/-NATS-27AAE1?logo=natsdotio&logoColor=white&style=flat-square)
-![gRPC](https://img.shields.io/badge/-gRPC-244c5a?logo=google&logoColor=white&style=flat-square)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?logo=graphql&logoColor=white&style=flat-square)
+- **[pulse](https://github.com/bete7512/pulse)**: distributed job queue in Go and PostgreSQL, with retries, crash recovery and cron schedules ([site](https://pulse.beteg.dev))
+- **[GoAuth](https://github.com/bete7512/goauth)**: authentication library for Go, with OAuth, two-factor and an admin console ([docs](https://goauth.beteg.dev))
+- **[scour](https://github.com/bete7512/scour)**: parallel directory walker for HPC file systems, about 5x faster than `filepath.WalkDir` on local NVMe
+- **[sidmap](https://github.com/bete7512/sidmap)**: maps Active Directory SIDs to Linux UIDs and GIDs in pure Go
+- **[Fathom](https://github.com/bete7512/fathom)**: disk usage analyzer for Linux, macOS and Windows, in Rust
 
-**Infrastructure**
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=flat-square)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white&style=flat-square)
-![NGINX](https://img.shields.io/badge/-NGINX-009639?logo=nginx&logoColor=white&style=flat-square)
-![Ansible](https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white&style=flat-square)
-![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white&style=flat-square)
+## Skills
 
-**Patterns**
-![Microservices](https://img.shields.io/badge/-Microservices-6DB33F?style=flat-square)
-![CQRS / DDD](https://img.shields.io/badge/-CQRS%20%2F%20DDD-764ABC?style=flat-square)
-![Event-Driven](https://img.shields.io/badge/-Event--Driven-FF6B35?style=flat-square)
+- **Languages:** Go (Golang), Rust, TypeScript, Node.js
+- **Backend:** gRPC, REST, GraphQL, microservices, event-driven architecture, PostgreSQL, MongoDB, NATS
+- **Cloud and DevOps:** AWS, Docker, Kubernetes, Terraform, HAProxy, NGINX, OpenTelemetry
 
-## Things I've built
+## Experience
 
-| Project | What it is |
-|---|---|
-| **[pulse](https://github.com/bete7512/pulse)** | Distributed job orchestration — scheduling, retries, and worker coordination |
+- **[Nodeum](https://www.nodeum.io)**, Backend Developer (current): data mobility across petabyte-scale hybrid storage, in Go
+- **Minab IT Solutions**, Backend Developer: Go, Hasura, PostgreSQL, AWS
+- **Rensys Engineering**, Full-Stack Developer: Node.js, Vue.js
+- **BSc in Information Technology**, Bahir Dar University
 
-## Writing
+## Writing about Go
 
-I write about Go internals and backend design at **[beteg.dev](https://www.beteg.dev)** — sync.Pool, goroutine leaks, error handling patterns.
+- [sync.Pool in Go: reusing objects instead of allocating them](https://www.beteg.dev/blogs/sync-pool-in-go-reusing-objects-instead-of-allocating-them)
+- [HTTP on the wire: framing, keep-alive, and connection pools](https://www.beteg.dev/blogs/http-on-the-wire-framing-keep-alive-and-connection-pools)
+- [Error handling in Go: sentinels, wrapping, and one middleware](https://www.beteg.dev/blogs/go-error-handling-patterns)
 
-## Elsewhere
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://linkedin.com/in/beteg)
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=flat-square)](mailto:contact@beteg.dev)
-
-<sub>Addis Ababa, remote. Open to backend, distributed systems, and infrastructure work.</sub>
+Hiring for a Go role? Email **[contact@beteg.dev](mailto:contact@beteg.dev)** or message me on **[LinkedIn](https://linkedin.com/in/beteg)**.

@@ -15,7 +15,7 @@ I build **distributed systems and high-performance backends in Go (Golang)**. I 
 - **[pulse](https://github.com/bete7512/pulse)**: distributed job queue in Go and PostgreSQL, with retries, crash recovery and cron schedules ([site](https://pulse.beteg.dev))
 - **[GoAuth](https://github.com/bete7512/goauth)**: authentication library for Go, with OAuth, two-factor and an admin console ([docs](https://goauth.beteg.dev))
 - **[scour](https://github.com/bete7512/scour)**: parallel directory walker for HPC file systems, about 5x faster than `filepath.WalkDir` on local NVMe
-- **[sidmap](https://github.com/bete7512/sidmap)**: maps Active Directory SIDs to Linux UIDs and GIDs in pure Go
+- **[sidmap](https://github.com/bete7512/sidmap)**: maps Active Directory SIDs to Linux UIDs and GIDs in Go
 - **[Fathom](https://github.com/bete7512/fathom)**: disk usage analyzer for Linux, macOS and Windows, in Rust
 
 ## Skills

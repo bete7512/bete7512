@@ -2,7 +2,6 @@
   <a href="https://www.beteg.dev"><img src="assets/banner.svg" alt="Bete Goshme, Golang distributed systems engineer. Diagram of data moving from GPFS and NFS through Go workers to S3." width="100%"></a>
 </p>
 
-# Bete Goshme
 # Golang Backend & Distributed Systems Engineer
 
 I build **distributed systems and high-performance backends in Go (Golang)**. I have 4+ years of backend experience and currently work at **[Nodeum](https://www.nodeum.io)**, on a petabyte-scale platform that moves data between parallel file systems (GPFS), NFS and S3 object storage.

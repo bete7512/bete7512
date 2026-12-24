@@ -32,4 +32,4 @@ I build **distributed systems and high-performance backends in Go (Golang)**. I 
 
 ## Contact
 
-Hiring for a Go role? Email **[contact@beteg.dev](mailto:contact@beteg.dev)** or message me on **[LinkedIn](https://linkedin.com/in/beteg)**.
+Email **[contact@beteg.dev](mailto:contact@beteg.dev)** or message me on **[LinkedIn](https://linkedin.com/in/beteg)**.

@@ -10,7 +10,7 @@ I build **distributed systems and high-performance backends in Go (Golang)**. I 
 
 **[Website](https://www.beteg.dev)** · **[LinkedIn](https://linkedin.com/in/beteg)** · **[contact@beteg.dev](mailto:contact@beteg.dev)**
 
-## Open-source projects
+## Projects
 
 - **[pulse](https://github.com/bete7512/pulse)**: distributed job queue in Go and PostgreSQL, with retries, crash recovery and cron schedules ([site](https://pulse.beteg.dev))
 - **[GoAuth](https://github.com/bete7512/goauth)**: authentication library for Go, with OAuth, two-factor and an admin console ([docs](https://goauth.beteg.dev))
@@ -29,12 +29,6 @@ I build **distributed systems and high-performance backends in Go (Golang)**. I 
 - **[Nodeum](https://www.nodeum.io)**, Backend Developer: data mobility across petabyte-scale hybrid storage, in Go
 - **Minab IT Solutions**, Backend Developer: Go, Hasura, PostgreSQL, AWS
 - **BSc in Information Technology**, Bahir Dar University
-
-## Writing about Go
-
-- [sync.Pool in Go: reusing objects instead of allocating them](https://www.beteg.dev/blogs/sync-pool-in-go-reusing-objects-instead-of-allocating-them)
-- [HTTP on the wire: framing, keep-alive, and connection pools](https://www.beteg.dev/blogs/http-on-the-wire-framing-keep-alive-and-connection-pools)
-- [Error handling in Go: sentinels, wrapping, and one middleware](https://www.beteg.dev/blogs/go-error-handling-patterns)
 
 ## Contact
 

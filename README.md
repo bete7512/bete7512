@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.beteg.dev"><img src="assets/banner.svg" alt="Bete Goshme, Golang distributed systems engineer. Diagram of data moving from GPFS and NFS through Go workers to S3." width="100%"></a>
+  <a href="https://www.beteg.dev"><img src="assets/banner.svg" alt="Golang backend and distributed systems. Diagram of data moving from GPFS and NFS through Go workers to S3." width="100%"></a>
 </p>
 
 # Golang Backend & Distributed Systems Engineer
